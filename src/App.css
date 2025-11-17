@@ -1,0 +1,318 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container-principal {
+  display: flex;
+  height: 100vh;
+}
+
+.container-BemVindo {
+  flex: 1;
+  background-color: #FFFFFF;
+  padding: 40px;
+  text-align: center;
+}
+
+.container-classificacao {
+  flex: 1;
+  background-color: #679F71;
+  padding: 40px;
+ 
+  
+}
+
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;  
+  object-fit: contain; 
+}
+
+h1 {
+  font-size: 30px;
+  margin: 0;
+  font-family: 'Roboto Slab';
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 40px;
+}
+
+p{
+  font-size:30px;
+}
+
+.descricao {
+  margin-top: 150px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 80px;
+}
+
+/*Estilização do upload de arquivos .pdf e .txt*/
+
+.upload-container {
+  margin-top: 15px;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-label {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 600px;
+  height:200px;
+  padding: 15px 30px;
+  background-color: #FFF5F5;
+  color: #000000;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+ 
+}
+
+.paragrafro-upload {
+  font-family: 'Roboto';
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555555;
+  align-items: center;
+}
+
+
+.arquivo-selecionado {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+.upload-icon{
+  width: 66px;
+  height: 50px;
+  margin-bottom: 10px;
+  object-fit: contain;
+  
+
+}
+
+/*Estilização divisor "OU" */
+
+.divisor {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+  gap: 15px;
+}
+
+.linha {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(8, 8, 8, 0.3);
+}
+
+.texto-ou {
+  color: #000000;
+  font-family: 'Roboto';
+  font-size: 16px;
+  padding: 0 10px;
+}
+
+/*----------------------------------------------------------------------------------*/
+
+/*Estilização da caixa de texto*/
+
+.text-container{
+  margin-top: 30px;
+  
+}
+
+.text-area{
+  background-color: #FFF5F5;
+  font-family: 'Roboto';
+  font-size: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  width: 600px;
+  height: 200px;
+  outline: none;
+ 
+}
+
+
+/*Estilização botão para classificar email*/
+
+.submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 600px;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #FFF5F5;
+  color: #000000;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+.enviar-icon{
+  position: absolute;
+  left: 24px;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  
+  
+}
+
+
+/* ===== MODAL ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 12px;
+  width: 1100px;
+  height: 550px;
+
+  /*max-width: 1000px;*/
+  /*max-height: 90vh;*/
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* Corpo branco */
+.modal-body-white {
+  padding: 40px 35px;
+  background-color: white;
+  text-align: center;
+}
+
+/* Check verde */
+.check-circle {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Título grande */
+.modal-titulo-grande {
+  font-size: 25px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 30px;
+}
+
+/* Container verde da resposta */
+.resposta-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  background-color: #7cb87c;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.resposta-header-verde {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.icone-editar {
+  font-size: 16px;
+}
+
+/* Caixa bege com texto */
+.resposta-texto-box {
+  background-color: #f5ebe5;
+  padding: 18px;
+  border-radius: 8px;
+  color: #333;
+  line-height: 1.7;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Botão Novo Email branco */
+.btn-novo-email-white {
+  background-color: white;
+  border: none;
+  padding: 12px 50px;
+  width: 400px;
+  height: 50px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.btn-novo-email-white:hover {
+  background-color: #f8f8f8;
+  border-color: #999;
+}
+
+/* Legenda embaixo */
+.legenda-texto {
+  text-align: left;
+  font-size: 12px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.legenda-texto p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.legenda-texto strong {
+  color: #000;
+  font-weight: 600;
+}
